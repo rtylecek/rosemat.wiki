@@ -1,11 +1,12 @@
-# Ground Truth Annotation Tool
+# ROSEMAT
+ Ground Truth Annotation Tool
 
 ## Requirements
 
 * Matlab R2016b or later
 * Matlab [Robotic System Toolbox](https://uk.mathworks.com/products/robotics.html)
 * Matlab [Image Processing Toolbox](https://uk.mathworks.com/help/images/index.html)
-* [EpicFlow](https://github.com/suhangpro/epicflow) for next frame transfer (included wrapper)
+* [EpicFlow](https://github.com/suhangpro/epicflow) for next frame transfer (included, wrapper)
 
 ## Initialization
 
