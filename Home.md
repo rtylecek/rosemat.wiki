@@ -10,6 +10,10 @@
 * Matlab [Image Processing Toolbox](https://uk.mathworks.com/help/images/index.html)
 * [EpicFlow](https://github.com/suhangpro/epicflow) for next frame transfer (included, wrapper)
 
+## Run
+
+Start `AnotForm.m` from Matlab desktop.
+
 ## Initialization
 
 1. Load calibration (camera icon) -> kalibr camchain-xyz.yaml
