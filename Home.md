@@ -9,6 +9,7 @@
 * Matlab [Robotic System Toolbox](https://uk.mathworks.com/products/robotics.html)
 * Matlab [Image Processing Toolbox](https://uk.mathworks.com/help/images/index.html)
 * [EpicFlow](https://github.com/suhangpro/epicflow) for next frame transfer (included, wrapper)
+   - must initialize submodule or clone into `utils/epicflow`
 
 ## Run
 
